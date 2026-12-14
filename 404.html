@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-S8E4SGQ04H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-S8E4SGQ04H');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <meta name="description" content="404 Page Not Found">
+  <meta name="author" content="Himanshu Balani">
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@700&family=Quicksand:wght@700&display=swap">
+  <title>404 Page Not Found</title>
+  <style>
+    body {
+      background-color: #90A8ED;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      font-family: 'Outfit', sans-serif;
+    }
+    .container {
+      width: 80%;
+      text-align: center;
+      padding-bottom: 3rem;
+    }
+    h1 {
+      font-size: 180px;
+      font-weight: bold;
+      margin: 0;
+      color: white;
+      text-shadow: -3px 3px 0 #000, 3px 3px 0 #000, 3px -3px 0 #000, -3px -3px 0 #000;
+    }
+    h2 {
+      font-size: 36px;
+      font-weight: bold;
+      color: #121212;
+      margin: 20px;
+    }
+    .home-btn {
+      display: inline-block;
+      background-color: #FAFAFA;
+      color: #121212;
+      text-decoration: none;
+      padding: 10px 22px;
+      border: 3px solid #121212;
+      border-radius: 18px;
+      box-shadow: 6px 6px 0px #121212;
+      font-size: 20px;
+      font-weight: bold;
+      transition: transform 0.2s ease;
+    }
+    .home-btn:hover {
+      transform: translateY(-4px);
+    }
+    .bottom-bar {
+      background-color: #101010;
+      padding: 6px;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 5px;
+      font-family: 'Quicksand', sans-serif;
+      font-size: 12px;
+      font-weight: bold;
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+    }
+    .heart-icon {
+      color: red;
+      font-size: 16px;
+    }
+    @media (max-width: 768px) {
+      h1 { font-size: 110px; }
+      h2 { font-size: 26px; }
+      .container { width: 90%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>4🐼4</h1>
+    <h2>Uh oh! This page doesn't exist. Let's go back home.</h2>
+    <a href="/" class="home-btn">go back home</a>
+  </div>
+
+  <div class="bottom-bar">
+    <span>© <span id="current-year"></span></span>
+    <span>Made with</span>
+    <span class="heart-icon">&hearts;</span>
+    <span>by Himanshu Balani</span>
+  </div>
+
+  <script>
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
