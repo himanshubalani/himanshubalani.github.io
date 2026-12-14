@@ -1,0 +1,268 @@
+.otw-wrap {
+  position: relative;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  z-index: 20;
+}
+
+/* Trigger Pill */
+.otw-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1.05rem;
+  border-radius: var(--radius-pill);
+  border: var(--border-width) solid var(--color-black);
+  background-color: var(--color-light-lime);
+  color: var(--color-black);
+  font-family: 'Quicksand', sans-serif;
+  font-weight: 700;
+  font-size: 1rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.otw-pill:focus-visible {
+  outline: 3px solid var(--color-black);
+  outline-offset: 3px;
+}
+
+
+
+.otw-chevron {
+  font-size: 0.75rem;
+  transition: transform 180ms ease;
+}
+
+.otw-wrap.is-open .otw-chevron {
+  transform: rotate(180deg);
+}
+
+/* Expandable Card */
+.otw-card {
+  position: absolute;
+  bottom: calc(100% + 10px);
+  left: 50%;
+  width: max-content;
+  max-width: calc(100vw - 2rem);
+  background: var(--surface);
+  color: var(--ink);
+  border: var(--border-width) solid var(--color-black);
+  border-radius: var(--radius-md);
+  text-align: left;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translate(-50%, 6px);
+  transition: opacity 180ms ease, transform 180ms ease, visibility 180ms ease;
+}
+
+/* Hover bridge: only active when open so it never blocks hero clicks */
+.otw-card::before {
+  content: '';
+  position: absolute;
+  bottom: -12px;
+  left: 0;
+  right: 0;
+  height: 12px;
+  pointer-events: none;
+}
+
+.otw-wrap.is-open .otw-card,
+.otw-wrap:focus-within .otw-card {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translate(-50%, 0);
+}
+
+.otw-wrap.is-open .otw-card::before,
+.otw-wrap:focus-within .otw-card::before {
+  pointer-events: auto;
+}
+
+.otw-card-header {
+  background-color: var(--color-light-lime);
+  color: var(--color-black);
+  border-top: var(--border-width) solid var(--color-black);
+  border-radius: 0 0 calc(var(--radius-md) - 3px) calc(var(--radius-md) - 3px);
+  padding: 0.45rem 0.9rem;
+  font-family: 'Quicksand', sans-serif;
+  font-weight: 700;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.otw-card-body {
+  padding: 0.5rem 0.75rem;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.6rem;
+  flex-wrap: nowrap;
+}
+
+.otw-timeline {
+  font-family: 'Quicksand', sans-serif;
+  font-size: 0.95rem;
+  line-height: 1.2;
+  color: var(--ink);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.otw-chips {
+  list-style: none;
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 0.3rem;
+  flex-shrink: 0;
+}
+
+.otw-chip {
+  font-family: 'Quicksand', sans-serif;
+  font-weight: 700;
+  font-size: 0.88rem;
+  padding: 0.3rem 0.6rem;
+  border-radius: var(--radius-sm);
+  border: 2px solid var(--color-black);
+  background: var(--surface-alt);
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.otw-cta {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.35rem 0.75rem;
+  border-radius: var(--radius-sm);
+  border: 2px solid var(--color-black);
+  background-color: var(--color-light-pink);
+  color: var(--color-black);
+  box-shadow: 3px 3px 0px var(--color-black);
+  font-family: 'Quicksand', sans-serif;
+  font-weight: 700;
+  font-size: 0.92rem;
+  white-space: nowrap;
+  flex-shrink: 0;
+  margin-left: auto;
+  transition: transform 150ms ease;
+}
+
+.otw-cta:hover {
+  transform: translateY(-2px);
+}
+
+/* Dark Theme */
+[data-theme='dark'] .otw-pill {
+  background-color: var(--surface);
+  color: var(--color-light-lime);
+  border-color: var(--color-light-lime);
+}
+
+[data-theme='dark'] .otw-pill:focus-visible {
+  outline-color: var(--color-light-lime);
+}
+
+[data-theme='dark'] .otw-card {
+  border-color: var(--color-light-lime);
+}
+
+[data-theme='dark'] .otw-card-header {
+  border-top-color: var(--color-light-lime);
+}
+
+[data-theme='dark'] .otw-chip {
+  border-color: color-mix(in srgb, var(--color-light-lime) 30%, transparent);
+}
+
+[data-theme='dark'] .otw-cta {
+  border-color: color-mix(in srgb, var(--color-light-pink) 90%, transparent);
+  background-color: black;
+  color: var(--color-light-pink);
+  transition: transform 150ms ease;
+}
+
+[data-theme='dark'] .otw-cta:hover {
+  transform: translateY(-2px);
+  background-color: var(--color-light-pink);
+  color: var(--color-black);
+}
+
+.otw-card-footer {
+  display: contents;
+}
+
+@media (max-width: 900px) {
+  .otw-pill {
+    font-size: 0.88rem;
+    padding: 0.45rem 0.9rem;
+  }
+
+  .otw-card {
+    bottom: auto;
+    top: calc(100% + 10px);
+    width: min(340px, calc(100vw - 2rem));
+    transform: translate(-50%, -6px);
+  }
+
+  .otw-card::before {
+    bottom: auto;
+    top: -12px;
+  }
+
+  .otw-card-body {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+    padding: 0.85rem;
+  }
+
+  .otw-timeline {
+    white-space: normal;
+    font-size: 0.9rem;
+    line-height: 1.35;
+  }
+
+  .otw-chips {
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+
+  .otw-chip {
+    font-size: 0.82rem;
+    white-space: normal;
+  }
+
+  .otw-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: 0.15rem;
+  }
+
+  /* Hides BoxCircles inside the card footer on mobile */
+  .otw-card-footer > div {
+    display: none !important;
+  }
+
+  .otw-cta {
+    margin-left: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .otw-chevron,
+  .otw-card,
+  .otw-cta {
+    transition: none;
+  }
+
+  .otw-card {
+    transform: translate(-50%, 0);
+  }
+}

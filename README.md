@@ -1,21 +1,16 @@
-# himanshubalani.github.io
-The second iteration of my portfolio website
+# React + Vite
 
-[![pages-build-deployment](https://github.com/himanshubalani/himanshubalani.github.io/actions/workflows/pages/pages-build-deployment/badge.svg?branch=v2-alpha)](https://github.com/himanshubalani/himanshubalani.github.io/actions/workflows/pages/pages-build-deployment)
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-### Progress #2
+Currently, two official plugins are available:
 
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
+## React Compiler
 
-https://github.com/himanshubalani/himanshubalani.github.io/assets/85930567/af739441-2375-42ec-9e7d-7eeaa35f15a2
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
+## Expanding the ESLint configuration
 
-
-### Progress #1
-
-
-https://github.com/himanshubalani/himanshubalani.github.io/assets/85930567/19fc8b6a-4991-4506-b592-833b59308806
-
-
-![Github Flutter Banner](https://github.com/himanshubalani/nameheaders/blob/main/Github%20Flutter.png?raw=true)
-
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.

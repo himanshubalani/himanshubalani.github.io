@@ -1,0 +1,88 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: 'Outfit', sans-serif;
+}
+
+body {
+  background-color: var(--page-bg);
+  color: var(--ink);
+  transition: background-color 450ms ease, color 250ms ease;
+  overflow-x: clip; /* Keeps position: sticky working */
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* One-pager section layout */
+.page-section {
+  position: relative;
+  min-height: calc(100vh - 60px);
+  scroll-margin-top: 60px;
+  padding: 3rem 1.5rem;
+}
+
+.section-shell {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr); /* Prevents grid blowout */
+  gap: 2rem;
+  align-items: start;
+}
+
+/* Left Vertical Section Header (Desktop) */
+.section-header {
+  position: sticky;
+  top: 42vh;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-family: 'Quicksand', sans-serif;
+  font-weight: 700;
+  font-size: clamp(2.25rem, 3.5vw, 3.25rem);
+  line-height: 1;
+  user-select: none;
+  color: var(--section-accent, var(--ink));
+}
+
+[data-theme="light"] .section-header,
+:root:not([data-theme="dark"]) .section-header {
+  color: var(--color-black);
+}
+
+/* Hover Lift (replaces OnHover widget) */
+.hover-lift {
+  transition: transform 200ms ease, background-color 200ms ease;
+}
+
+.hover-lift:hover {
+  transform: translateY(-6px);
+}
+
+/* Unified 900px Breakpoint */
+@media (max-width: 900px) {
+  .page-section {
+    padding: 2rem 1rem;
+  }
+
+  .section-shell {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .section-header {
+    position: static;
+    writing-mode: horizontal-tb;
+    transform: none;
+    text-align: center;
+    font-size: 2.75rem;
+    margin-bottom: 0.5rem;
+  }
+}

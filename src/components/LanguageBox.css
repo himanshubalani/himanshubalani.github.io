@@ -1,0 +1,33 @@
+ .lang-box {
+  display: inline-block;
+  padding: 0.25rem 0.55rem;
+  border-radius: var(--radius-sm);
+  border: 2.5px solid var(--lang-border, var(--color-black));
+  background-color: var(--lang-bg, var(--lang-color));
+  color: var(--lang-fg, var(--color-black));
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+/* Toned-down variant for non-clickable skill & stack chips */
+.lang-box--subtle {
+  padding: 0.2rem 0.5rem;
+  border-radius: var(--radius-xs);
+  border-width: 1.5px;
+  --lang-border: color-mix(in srgb, var(--color-black) 90%, transparent);
+  --lang-bg: color-mix(in srgb, var(--lang-color) 52%, var(--surface));
+  --lang-fg: var(--color-black);
+  font-weight: 600;
+}
+
+[data-theme="dark"] .lang-box {
+  --lang-bg: transparent;
+  --lang-border: var(--lang-color);
+  --lang-fg: var(--lang-color);
+}
+
+[data-theme="dark"] .lang-box--subtle {
+  --lang-bg: color-mix(in srgb, var(--lang-color) 10%, var(--surface));
+  --lang-border: color-mix(in srgb, var(--lang-color) 45%, transparent);
+  --lang-fg: color-mix(in srgb, var(--lang-color) 55%, var(--color-white));
+}

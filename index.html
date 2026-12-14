@@ -1,7 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <!-- Google tag (gtag.js) -->
+  <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Quicksand:wght@600;700&family=Rubik:wght@400;500;600;700&display=swap"
+    />
+
+    <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-S8E4SGQ04H"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -10,87 +17,52 @@
 
   gtag('config', 'G-S8E4SGQ04H');
 </script>
-    <!--
-      If you are serving your web app in a path other than the root, change the
-      href value below to reflect the base path you are serving from.
 
-      The path provided below has to start and end with a slash "/" in order for
-      it to work correctly.
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+    <meta name="description" property="og:description" content="Himanshu Balani's Portfolio Website." />
+    <meta name="author" content="Himanshu Balani" />
+    <meta name="keywords" content="Portfolio, Flutter Developer, Himanshu Balani, Web Developer, Mobile App Developer" />
 
-      For more details:
-      * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+    <!-- Open Graph -->
+    <meta property="og:title" content="Himanshu Balani" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://himanshubalani.com/" />
+    <meta property="og:image" content="https://raw.githubusercontent.com/himanshubalani/nameheaders/main/Portfolio%20Banner.png" />
 
-      This is a placeholder for base href that will be replaced by the value of
-      the `--base-href` argument provided to `flutter build`.
-    -->
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@himanshubalani5" />
+    <meta name="twitter:creator" content="@himanshubalani5" />
+    <meta name="twitter:title" content="Himanshu Balani" />
+    <meta name="twitter:description" content="Himanshu Balani's Portfolio Website." />
+    <meta name="twitter:image" content="https://raw.githubusercontent.com/himanshubalani/nameheaders/main/Portfolio%20Banner.png" />
 
-    <meta charset="UTF-8">
-    <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-    <meta name="description" property="og:description" content="Himanshu Balani's Portfolio Website.">
-    <meta name="author" content="Himanshu Balani">
-    <meta name="keywords" content="Portfolio, Flutter Developer, Himanshu Balani, Web Developer, Mobile App Developer">
-
-    <!-- Open Graph meta tags -->
-    <meta property="og:title" content="Himanshu Balani">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://himanshubalani.com/">
-    <meta name="image" property="og:image" content="https://raw.githubusercontent.com/himanshubalani/nameheaders/main/Portfolio%20Banner.png">
-
-    <!-- Twitter metatags -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:site" content="@himanshubalani5">
-    <meta name="twitter:creator" content="@himanshubalani5">
-    <meta name="twitter:title" content="Himanshu Balani">
-    <meta name="twitter:description" content="Himanshu Balani's Portfolio Website.">
-    <meta name="twitter:image" content="https://raw.githubusercontent.com/himanshubalani/nameheaders/main/Portfolio%20Banner.png">
-
-    <!-- iOS meta tags & icons -->
-    <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-status-bar-style" content="default">
-    <meta name="apple-mobile-web-app-title" content="Himanshu Balani">
-    <link rel="apple-touch-icon" href="icons/Icon-192.png">
-    <meta flt-viewport="" name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
-
-    <!-- PWA & UI meta tags -->
-    <meta name="theme-color" content="#90A8ED">
-    <link rel="canonical" href="https://himanshubalani.com/">
-
-    <!-- Favicon -->
-        <link rel="icon" href="/icons/favicon.ico" sizes="any">
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <!-- PWA & Icons -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Himanshu Balani" />
+    <meta name="theme-color" content="#90A8ED" />
+    <link rel="canonical" href="https://himanshubalani.com/" />
+    <link rel="icon" type="image/webp" href="/favicon.webp" />
+    <link rel="manifest" href="/manifest.json" />
 
     <title>Himanshu Balani</title>
-    <link rel="manifest" href="manifest.json">
-    <!-- This script adds the flutter initialization JS code -->
-    <script src="flutter.js" defer></script>
-</head>
-<body>
-<style>
-    body {
-      background-color: #90A8ED;
-      height: 100vh;
-      width: 100vw;
-      margin: 0;
-      font-family: 'Outfit', sans-serif;
-    }
 
-    .main-content {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      background-color: #90A8ED;
-      height: 100dvh;
-      width: 100dvw;
-      transition: opacity 5s ease-out;
-    }
-
-
-
-</style>
-<script src="flutter_bootstrap.js" async></script>
-<div class= "main-content" id="loader-content">
-   <img src="favicon.webp" alt="hb" style="max-width: 150px; max-height: 150px;">
-   </div>
-</body>
+    <!-- Prevent light-to-dark flash on initial load -->
+    <script>
+      (function () {
+        var saved = localStorage.getItem('portfolio-theme');
+        if (saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>

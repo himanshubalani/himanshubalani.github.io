@@ -1,0 +1,116 @@
+:root {
+  /* Standard Colors */
+  --color-black: #121212;
+  --color-white: #F0F0F0;
+  --color-offwhite: #F0F4F7;
+
+  /* Section Backgrounds */
+  --color-primary-purple: #90a8ed;
+  --color-sky-blue: #93D6F1;
+  --color-light-peach: #F8D6B3;
+  --color-light-pink: #FCDFFF;
+
+  /* Pill Colors */
+  --color-discord: #7289DA;
+  --color-tooljet-blue: #4075EF;
+  --color-rusty-orange: #E3A018;
+  --color-lavender-pink: #FFB2EF;
+  --color-collections: #C7F0D8;
+
+  /* Accents & Socials */
+  --color-bright-orange: #FFDB58;
+  --color-mango-yellow: #FBFF2F;
+  --color-light-lime: #BAFCA2;
+  --color-mint-green: #2D6A4F;
+  --color-coral-red: #FFA07A;
+  --color-dark-lavender: #261B46;
+  --color-seafoam: #8ADEEF;
+  --color-cream-peach: #F1DBBF;
+  --color-pale-aqua: #95B2D8;
+  --color-pale-yellow: #FDFD96;
+  --color-light-lavender: #E3DFF2;
+  --color-royal-blue: #8DA6F5;
+  --color-dark-purple: #A388EE;
+  --color-dark-red: #FF6B6B;
+  --color-youtube: #EE0F0F;
+  --color-sessionize: #1AB394;
+  --color-orchid: #A1C837;
+
+  --color-email: #EA4335;
+  --color-linkedin: #0077B5;
+  --color-github: #24292E;
+  --color-xtwitter: #EBEBE8;
+  --color-instagram: #D62976;
+  --color-peerlist: #00AB46;
+  --color-letterboxd: #FF8000;
+  --color-scholar: #4285F4;
+
+  /* Consistent Neo-Brutalist Tokens */
+  --border-width: 2.5px;
+  --radius-xs: 9px;
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-pill: 999px;
+  --shadow-offset: 4px 4px 0px;
+
+  /* Theme-aware Surface Defaults (Light) */
+  --surface: var(--color-white);
+  --surface-alt: var(--color-offwhite);
+  --ink: var(--color-black);
+  --nav-bg: var(--color-white);
+  --nav-fg: var(--color-black);
+
+  /* Active Section Background (updated via body[data-section]) */
+  --page-bg: var(--color-primary-purple);
+}
+
+[data-theme="dark"] {
+  --surface: var(--color-black);
+  --surface-alt: var(--color-black);
+  --ink: var(--color-white);
+  --nav-bg: var(--color-black);
+  --nav-fg: var(--color-white);
+  --page-bg: var(--color-black);
+}
+
+/* Light-mode section-driven background transitions */
+body[data-section="home"]     { --page-bg: var(--color-primary-purple); }
+body[data-section="about"]    { --page-bg: var(--color-sky-blue); }
+body[data-section="projects"] { --page-bg: var(--color-light-peach); }
+body[data-section="socials"]  { --page-bg: var(--color-light-pink); }
+
+[data-theme="dark"] body[data-section] {
+  --page-bg: var(--color-black);
+}
+
+[data-theme="dark"] .box-circles {
+  --circle-fill: var(--circle-dark-fill);
+}
+
+/* White foreground for all social buttons */
+.social-link-btn {
+  color: #ffffff !important;
+}
+
+/* GitHub retains its dark background */
+.social-link-btn[data-social="github"] {
+  color: #ffffff !important;
+}
+
+/* X needs a dark background to support white text/icons in light mode */
+.social-link-btn[data-social="x"] {
+  --sl-bg: #121212;
+  background-color: #121212 !important;
+}
+
+[data-theme="dark"] .social-link-btn[data-social="x"] {
+  --sl-bg: var(--color-black);
+  background-color: var(--color-black) !important;
+}
+
+/* Dark mode X hover: background becomes light, foreground dark */
+[data-theme="dark"] .social-link-btn[data-social="x"]:hover {
+  --sl-bg: var(--pf-color);
+  background-color: var(--pf-color) !important;
+  color: #121212 !important;
+}

@@ -1,0 +1,70 @@
+.bio-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.38rem;
+  padding: 0.22rem 0.72rem;
+  margin: 0;
+  border-radius: var(--radius-pill);
+  border: var(--border-width) solid var(--color-black);
+  background-color: var(--bp-color, var(--color-light-lime));
+  color: var(--color-black);
+  font-family: 'Quicksand', sans-serif;
+  font-weight: 700;
+  font-size: 0.85rem;
+  line-height: 1.15;
+  white-space: nowrap;
+  vertical-align: baseline;
+  cursor: pointer;
+  position: relative;
+  transition: transform 140ms ease;
+}
+
+/* Scale BoxCircles slightly so pills sit comfortably inside body text */
+.bio-pill .box-circle {
+  width: 13px !important;
+  height: 13px !important;
+}
+
+.bio-pill-arrow {
+  font-size: 0.85em;
+  line-height: 1;
+}
+
+.bio-pill:active {
+  transform: translateY(1px);
+}
+
+.bio-pill:focus-visible {
+  outline: 3px solid var(--color-black);
+  outline-offset: 2px;
+}
+
+/* Dark Theme: mirrors .otw-pill in OpenToWorkPill.css */
+[data-theme='dark'] .bio-pill {
+  background-color: var(--surface);
+  color: var(--bp-color, var(--color-light-lime));
+  border-color: var(--bp-color, var(--color-light-lime));
+}
+
+[data-theme='dark'] .bio-pill:focus-visible {
+  outline-color: var(--bp-color, var(--color-light-lime));
+}
+
+/* Mobile: comfortably tappable without inflating line height */
+@media (max-width: 900px) {
+  .bio-pill {
+    padding: 0.3rem 0.78rem;
+  }
+
+  .bio-pill::after {
+    content: '';
+    position: absolute;
+    inset: -7px -4px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bio-pill {
+    transition: none;
+  }
+}
