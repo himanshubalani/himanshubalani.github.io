@@ -124,7 +124,7 @@ export default function AboutSection() {
           <div className="about-bottom-row">
             <LinkCard
               href="https://sessionize.com/himanshubalani/?ref=portfolio&utm_medium=website"
-              imageUrl="https://raw.githubusercontent.com/himanshubalani/himanshubalani.github.io/refs/heads/main/assets/assets/images/talksimage.webp"
+              imageUrl="/images/talksimage.webp"
               icon={<SiSessionize />}
               label="talks"
               frameColor="var(--color-offwhite)"
