@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { SiYoutubemusic } from 'react-icons/si';
 import BoxCircles from './BoxCircles';
 
@@ -41,8 +41,30 @@ function ensureReadableOnDark(hex) {
 
 export default function LiveMusicPill() {
   const [music, setMusic] = useState(null);
+  const [shouldFetch, setShouldFetch] = useState(false);
+  const anchorRef = useRef(null);
 
   useEffect(() => {
+    const el = anchorRef.current;
+    if (!el || shouldFetch) return;
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) {
+          setShouldFetch(true);
+          observer.disconnect();
+        }
+      },
+      { rootMargin: '400px 0px' }
+    );
+
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, [shouldFetch]);
+
+  useEffect(() => {
+    if (!shouldFetch) return;
+
     let active = true;
     const fetchMusic = async () => {
       try {
@@ -61,14 +83,16 @@ export default function LiveMusicPill() {
       active = false;
       clearInterval(id);
     };
-  }, []);
+  }, [shouldFetch]);
 
-  if (!music || music.isPlaying === false) return null;
+  if (!music || music.isPlaying === false) {
+    return <div ref={anchorRef} aria-hidden="true" />;
+  }
 
   const title = music.title || 'Unknown';
   const artist = music.artist || 'Unknown';
   const albumArt = getOptimizedAlbumArt(music.albumArt);
-const albumSize = 26;
+  const albumSize = 26;
 
   const dominantColor = normalizeHex(music.albumColor);
   const darkAccentColor = ensureReadableOnDark(dominantColor);
@@ -86,6 +110,7 @@ const albumSize = 26;
         '--dark-accent': darkAccentColor,
         '--pill-text': lightText ? 'var(--color-white)' : 'var(--color-black)',
       }}
+      ref={anchorRef}
     >
       <style>{`
         .live-music-pill {
@@ -147,8 +172,8 @@ const albumSize = 26;
             className="live-music-art"
             referrerPolicy="no-referrer"
             width={albumSize}
-    height={albumSize}
-    loading="lazy"
+            height={albumSize}
+            loading="lazy"
           />
         )}
         <span className="live-music-track">
