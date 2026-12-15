@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 
 export function useTheme() {
   const [theme, setTheme] = useState(() => {
+    if (typeof window === 'undefined') return 'light';
     const saved = localStorage.getItem('portfolio-theme');
     return saved === 'dark' ? 'dark' : 'light';
   });

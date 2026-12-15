@@ -1,0 +1,37 @@
+# Himanshu Balani
+
+> Developer and technical writer from India, MTech AI/ML student at RBU, building AI productivity tools under the Clerio suite. Open to research internships for Summer 2027.
+
+## Core Links
+- [Portfolio](https://himanshubalani.com/): Canonical site with projects, work experience, skills, talks, and contact links
+- [Hertz by Himanshu](https://blog.himanshubalani.com): Canonical technical blog on AI, web development, and networking
+- [Resume](https://flowcv.com/resume/ndw4bwkh38): Education, experience, and skills
+- [Published LLM Paper](https://doi.org/10.1063/5.0234110): Peer-reviewed paper on large language models
+- [Google Scholar](https://scholar.google.com/citations?hl=en&user=aQZbgg8AAAAJ): Research citations profile
+
+## Clerio Suite
+Clerio is an umbrella name for Himanshu's AI productivity projects, listed below.
+
+- [ClerioGPT](https://gpt.askclerio.dev): Multi-model AI chat assistant with streaming and Tavily web search
+- [AskClerio](https://github.com/himanshubalani/askclerio): Human-in-the-loop AI assistant for Gmail and Google Calendar
+- [Clerio Notebook](https://github.com/himanshubalani/clerio_notebook): AI research workspace with deep-linked source citations
+- [ClerioCode](https://github.com/himanshubalani/cleriocode): AI product-delivery workflow from PRD and Kanban to code review
+
+## Other Projects
+- [Git AutoWiki](https://github.com/himanshubalani/Git-AutoWiki): Repository-aware RAG assistant for GitHub codebases with line-level citations
+- [combdir](https://github.com/himanshubalani/combdir): PowerShell CLI that bundles directory files into Markdown for AI tools
+- [gogit](https://github.com/himanshubalani/gogit): Windows CLI scripts to open Git remote URLs in a browser
+- [VEDAS](https://github.com/himanshubalani/vedas_flutter): Flutter app for distraction-free learning
+
+## Writing & Talks
+- [ToolJet Writing Portfolio](https://himanshubalani.com/tooljet): Technical writing and SEO blog work for ToolJet
+- [Sessionize Speaker Profile](https://sessionize.com/himanshubalani/): Conference and community talks
+
+## Other
+- [Collections](https://himanshubalani.com/collections/): Curated resources
+- [Photo Album](https://album.himanshubalani.com): Personal photography showcase
+
+## Contact
+- Email: hello@himanshubalani.com
+- [GitHub](https://github.com/himanshubalani)
+- [LinkedIn](https://www.linkedin.com/in/himanshubalani/)

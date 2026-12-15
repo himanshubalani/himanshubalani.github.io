@@ -128,7 +128,7 @@
   font-size: 0.88rem;
   padding: 0.3rem 0.6rem;
   border-radius: var(--radius-sm);
-  border: 2px solid var(--color-black);
+  border: 2px solid color-mix(in srgb, var(--color-black) 100%, transparent);
   background: var(--surface-alt);
   color: var(--ink);
   white-space: nowrap;

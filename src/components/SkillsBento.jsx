@@ -21,10 +21,10 @@ export default function SkillsBento() {
           padding: 0.65rem 1rem;
           background: #FFFF00;
           color: var(--color-black);
-          border: 2px solid var(--color-black);
+          border: 3px solid var(--color-black);
           border-bottom: none;
           border-radius: 18px 18px 0 0;
-          box-shadow: 5px 5px 0 var(--color-black);
+          box-shadow: 5px 0px 0 var(--color-black);
           font-weight: 700;
           font-size: 1.15rem;
         }
@@ -32,7 +32,8 @@ export default function SkillsBento() {
           border-radius: 0 18px 18px 18px;
           box-shadow: 5px 5px 0 var(--color-black);
           overflow: hidden;
-          border: 2px solid var(--color-black);
+          border: 3px solid var(--color-black);
+          border-top-width: 3px;
         }
         .skills-row {
           display: flex;

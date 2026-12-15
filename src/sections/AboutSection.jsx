@@ -71,7 +71,7 @@ export default function AboutSection() {
                 <img src="/images/profileimage3.webp" alt="Himanshu Balani" />
               </div>
               <NeoBrutalButton
-                text="let's chat"
+                text="contact me"
                 href="#socials"
                 color="var(--color-light-pink)"
               />
